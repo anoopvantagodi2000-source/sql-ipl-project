@@ -52,7 +52,7 @@ The objective is to extract meaningful insights from ball-by-ball records, match
 ### 1. Clone the repository
 
 ```bash
-git clone  https://gitlab.com/mountblue/39.3/anoop/ipl_analysis_psql
+git clone  https://github.com/anoopvantagodi2000-source/sql-ipl-project
 ```
 
 ### 2. Initialize the database
