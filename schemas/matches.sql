@@ -1,0 +1,20 @@
+CREATE TABLE matches (
+    id INTEGER PRIMARY KEY,
+    season INTEGER,
+    city VARCHAR(100),
+    date DATE,
+    team1 VARCHAR(100),
+    team2 VARCHAR(100),
+    toss_winner VARCHAR(100),
+    toss_decision VARCHAR(100),
+    result VARCHAR(30),
+    dl_applied INTEGER,
+    winner VARCHAR(100),
+    win_by_runs INTEGER,
+    win_by_wickets INTEGER,
+    player_of_match VARCHAR(100),
+    venue VARCHAR(200),
+    umpire1 VARCHAR(100),
+    umpire2 VARCHAR(100),
+    umpire3 VARCHAR(100)
+)

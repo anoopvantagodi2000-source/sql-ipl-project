@@ -1,0 +1,33 @@
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE & Editor Directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# PostgreSQL & Database Files
+*.dump
+*.sql.gz
+*.backup
+.psql_history
+
+# Environment & Secrets (if you store DB credentials locally)
+.env
+.env.local
+*.secret
+
+# Generated Output Files (uncomment the lines below if you prefer not to commit query results)
+# output/*.txt
+# output/*.csv
+
+# Large Raw Datasets (uncomment if resources are too large for GitHub)
+# resources/*.csv

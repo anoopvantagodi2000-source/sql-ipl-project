@@ -1,0 +1,18 @@
+           winner            | total_wins 
+-----------------------------+------------
+ Rising Pune Supergiants     |          5
+ Kochi Tuskers Kerala        |          6
+ Rising Pune Supergiant      |         10
+ Pune Warriors               |         12
+ Gujarat Lions               |         13
+ Deccan Chargers             |         29
+ Sunrisers Hyderabad         |         42
+ Delhi Daredevils            |         62
+ Rajasthan Royals            |         63
+ Kings XI Punjab             |         70
+ Royal Challengers Bangalore |         73
+ Kolkata Knight Riders       |         77
+ Chennai Super Kings         |         79
+ Mumbai Indians              |         92
+(14 rows)
+
